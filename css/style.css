@@ -1,0 +1,173 @@
+@charset "UTF-8";
+@import url(my-reset.css);
+
+body {
+  background-color: #111;
+  color: #fff;
+}
+/* ====================================  */
+/* ===header===========================  */
+/* ====================================  */
+header {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.3)), url(../images/header-bg.jpg) center no-repeat;
+  background-size: cover;
+  padding: 10px 8%;
+  position: relative;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+nav .logo {
+  font-size: 32px;
+  font-weight: 800;
+}
+nav .logo a {
+  color: #db0001;
+}
+nav button {
+  border: 0;
+  background: #db0001;
+  border-radius: 5px;
+  color: #fff;
+  padding: 10px 24px;
+  margin-left: 10px;
+  cursor: pointer;
+  border: 1px solid #db0001;
+}
+.lang {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #fff;
+  background: transparent;
+  column-gap: 4px;
+}
+.header-content {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.header-content h2 {
+  font-size: 60px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: -1px;
+  max-width: 650px;
+  margin-bottom: 20px;
+  white-space: wrap;
+  white-space: nowrap;
+}
+.header-content h3 {
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+.header-content .add-email {
+  background-color: #fff;
+  border-radius: 4px;
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.header-content .add-email input {
+  border: 0;
+  outline: 0;
+  flex: 1;
+  margin-left: 20px;
+}
+.header-content .add-email button {
+  border: 0;
+  background-color: #db0001;
+  color: #fff;
+  font-size: 16px;
+  padding: 15px 30px;
+  /* width:30px;   height:50px; */
+  cursor: pointer;
+}
+/* ====================================  */
+/* ===배너==========================  */
+/* ====================================  */
+section {
+    padding: 40px 10%;
+}
+section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+
+}
+section h3 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+section p {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0 0 30px 0;
+}
+section button {
+    border: 0;
+    outline: 0;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 5px;
+}
+/* --------------배너영역------------- */
+.banner-content{
+    border-radius: 6px;
+/* vendor prefix */
+/* 크롬, 사파리, 구형 안드로이드, ios, 엣지 */
+background: -webkit-linear-gradient(to right #651c3d 0%, #280a2b 60%);
+
+background: -moz-linear graient(to right #651c3d 0%, #280a2b 60%);
+
+.select-menu{
+    border: 1px solid #fff;
+    background: transparent;
+    color: #fff;
+    padding: 10px 24px;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+/* ====================================  */
+/* ===배너==========================  */
+/* ====================================  */
+
+
+#banner {
+  width: 100%;
+  padding: 60px 8%;
+  background-color: #1a1a1a;
+  text-align: center;
+}
+
+#banner h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+#banner h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+#banner .select-menu {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 4px;
+  border: 1px solid #db0001;
+  background-color: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+ 
